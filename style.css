@@ -1,0 +1,42 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+    background-color: bisque;
+}
+
+.container {
+    border: 2px solid black;
+    display: inline-block;
+    padding: 10px;
+    border-radius: 10px;
+    margin: 5px;
+}
+
+h1 {
+    text-align: center;
+}
+
+input, button {
+    padding: 5px;
+}
+li {
+    display: flex;
+    justify-content: space-between;
+}
+
+ul li {
+    list-style: none;
+    border: 1px solid black;
+    padding: 10px;
+    margin: 10px;
+}
